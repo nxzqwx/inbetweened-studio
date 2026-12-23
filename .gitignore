@@ -1,0 +1,17 @@
+node_modules/
+out/
+dist/
+build/
+.remotion/
+*.log
+.env*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Rendered output and media stay local
+*.mp4
+*.webm
+*.mov
+*.mp3
+*.wav
