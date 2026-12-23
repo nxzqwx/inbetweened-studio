@@ -2,6 +2,7 @@
   "name": "inbetweened-studio",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "A small Remotion studio for seeing how animation principles work, frame by frame",
   "scripts": {
     "dev": "remotion studio",

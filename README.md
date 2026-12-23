@@ -71,6 +71,8 @@ src/
 
 `npm run typecheck` checks the code for type errors.
 
-## Remotion licence
+## Licence
 
-Remotion is free for individuals and small companies, but larger companies need a paid licence. See the [Remotion licence](https://www.remotion.dev/license).
+The code in this repository is under the [MIT licence](LICENSE).
+
+Remotion, which it runs on, has its own licence. It is free for individuals and small companies, but larger companies need a paid one. See the [Remotion licence](https://www.remotion.dev/license).
